@@ -14,7 +14,7 @@ Measured on 24 test orders in Spanish and English, sent through the live system 
 
 | | By hand (timed, 10 orders) | With the system |
 |---|---|---|
-| Time per order | **Active human time:** 4 min 39 s with training | **Unattended runtime:** 1 min 7 s median, 4 min 23 s slowest |
+| Time per order | **Active human time:** 4 min 39 s with training | **Unattended runtime:** 1 min 7 s median, 4 min 23 s slowest (21 files read by the AI on the first pass) |
 | Right decision | 4 of 10 | **22 of 24** on the first pass |
 | Orders with an error, approved anyway | 3 of the 5 that had one | **0** |
 | Lost · processed twice | not tracked | **0 · 0** |

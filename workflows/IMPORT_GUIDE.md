@@ -70,7 +70,7 @@ intake_id,kind,seen_at,token,status,expires_x,deal_id,deal_stage,order_key,paylo
 | `{{SPREADSHEET_ID}}` | Your spreadsheet: the long code in its address | 01 |
 | `{{TELEGRAM_CHAT_ID}}` | The chat that receives alerts | 01, 02 |
 | `{{TEST_RECIPIENT_EMAIL}}` | The inbox for review and welcome emails | 01 |
-| `__TEST_RECIPIENT_EMAIL__` | People allowed to approve, separated by commas (module 201) | 01 |
+| `__TEST_RECIPIENT_EMAIL__` | People allowed to approve, in lowercase and separated by commas **with no spaces**, for example `ana@example.com,leo@example.com` (module 201). With a space or a capital letter, a valid approver is rejected | 01 |
 | `__STAGE_ID_*__` | Your six HubSpot stage IDs | 01 |
 | `{{DATA_STORE_ID}}` | Your data store: the number in its address | 01 |
 

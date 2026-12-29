@@ -14,7 +14,7 @@ Medidos con 24 órdenes de prueba en español e inglés, enviadas por el sistema
 
 | | A mano (10 órdenes cronometradas) | Con el sistema |
 |---|---|---|
-| Tiempo por orden | **Trabajo activo de una persona:** 4 min 39 s con capacitación | **Proceso automático:** 1 min 7 s de mediana, 4 min 23 s la más lenta |
+| Tiempo por orden | **Trabajo activo de una persona:** 4 min 39 s con capacitación | **Proceso automático:** 1 min 7 s de mediana, 4 min 23 s la más lenta (21 archivos leídos por la IA al primer envío) |
 | Decisión correcta | 4 de 10 | **22 de 24** al primer envío |
 | Órdenes con error, aprobadas igual | 3 de las 5 que lo tenían | **0** |
 | Perdidas · procesadas dos veces | sin registro | **0 · 0** |

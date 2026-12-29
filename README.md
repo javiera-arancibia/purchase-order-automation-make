@@ -41,9 +41,9 @@ Measured on 24 test orders in Spanish and English, sent through the live system 
 
 ## The system in action
 
-**Part of the main Make scenario** (208 modules): the entrance, the AI retry, the review emails and the branches that activate the customer.
+**Part of the main Make scenario** (208 modules): the entrance on the left, the review emails at the top right and the AI retry at the bottom.
 
-<img src="images/make_main_scenario.png" alt="Part of the main Make scenario" width="720">
+<img src="images/make_scenario.png" alt="Part of the main Make scenario" width="720">
 
 | An exception waits for a person | A hidden instruction for the AI, caught |
 |---|---|

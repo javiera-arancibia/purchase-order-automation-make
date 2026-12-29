@@ -41,9 +41,9 @@ Medidos con 24 órdenes de prueba en español e inglés, enviadas por el sistema
 
 ## El sistema en acción
 
-**Parte del escenario principal en Make** (208 módulos): la entrada, el reintento de la IA, los correos de revisión y las ramas que activan al cliente.
+**Parte del escenario principal en Make** (208 módulos): la entrada a la izquierda, los correos de revisión arriba a la derecha y el reintento de la IA abajo.
 
-<img src="images/make_main_scenario.png" alt="Parte del escenario principal en Make" width="720">
+<img src="images/make_scenario.png" alt="Parte del escenario principal en Make" width="720">
 
 | Una excepción espera a una persona | Una instrucción oculta para la IA, detectada |
 |---|---|

@@ -4,7 +4,7 @@
 
 ![Make](https://img.shields.io/badge/Make-automation-6D00CC) ![HubSpot](https://img.shields.io/badge/HubSpot-CRM-FF7A59) ![Gemini API](https://img.shields.io/badge/Gemini-API-4285F4) ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-**▶️ [Mira la demo de 83 segundos](https://youtu.be/1FiC8k0Jzb4)** · 📄 [Caso de estudio completo](case-study/CASO_ESTUDIO_ES.md) · [Read in English](README.md)
+**▶️ [Mira la demo de 83 segundos](https://youtu.be/P-YLtgsn_rs)** · 📄 [Caso de estudio completo](case-study/CASO_ESTUDIO_ES.md) · [Read in English](README.md)
 
 ![Tablero de resultados](images/dashboard_ES.png)
 

@@ -4,7 +4,7 @@
 **Herramientas:** Make · API de Google Gemini · HubSpot CRM (API REST) · Google Sheets · Gmail · Telegram · Webhooks · JSON<br>
 **Empresa:** Stockelo, un SaaS B2B que mantiene sincronizados el stock y los pedidos de tiendas de Latinoamérica y EE. UU. en todos sus canales de venta. Diseñé Stockelo como empresa demo para construir su operación de punta a punta, con herramientas reales, API reales y una línea base medida.
 
-▶️ **Mira la demo de 83 segundos:** https://youtu.be/1FiC8k0Jzb4
+▶️ **Mira la demo de 83 segundos:** https://youtu.be/P-YLtgsn_rs
 
 ![Tablero de resultados](../images/dashboard_ES.png)
 

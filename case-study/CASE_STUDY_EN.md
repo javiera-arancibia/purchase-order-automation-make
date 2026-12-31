@@ -4,7 +4,7 @@
 **Stack:** Make · Google Gemini API · HubSpot CRM (REST API) · Google Sheets · Gmail · Telegram · Webhooks · JSON<br>
 **Company:** Stockelo, a B2B SaaS that keeps stock and orders in sync across online sales channels for stores in Latin America and the US. I designed Stockelo as a demo company so I could build its operation end to end, with real tools, real APIs and a measured baseline.
 
-▶️ **Watch the 83-second demo:** https://youtu.be/YPi5N47LyA8
+▶️ **Watch the 83-second demo:** https://youtu.be/F3DnGScRSC8
 
 ![Results dashboard](../images/dashboard_EN.png)
 
